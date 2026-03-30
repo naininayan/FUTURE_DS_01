@@ -54,6 +54,13 @@ The objective of this project is to analyze business sales data to identify:
 - Sales trends show fluctuations over time
 
 ---
+## 3. Business Recommendations:
+- Focus more on Technology products for higher revenue
+- Increase marketing in high-performing regions
+- Improve sales strategy in low-performing regions
+- Promote top-selling products to maximize profit
+
+---
 
 ## 📁 Project Structure
 
